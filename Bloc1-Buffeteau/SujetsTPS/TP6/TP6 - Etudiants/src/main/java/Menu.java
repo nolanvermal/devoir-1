@@ -24,12 +24,22 @@ public class Menu
                     System.out.println("Fin du programme");
                     break;
                 case 1:
+                    String nom;
+                    String prenom;
+                    int mois;
+                    char sexe = scanner.next();
+                    do {
+                        System.out.println("Votre nom");
+                        nom = scanner.next();
+                    }while (nom.isEmpty());
+                    }
 
                     // À vous de jouer
 
 
                     break;
                 case 2:
+
                     String[][] employes = new String[8][3];
                     // À vous de jouer
 
